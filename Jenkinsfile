@@ -7,7 +7,7 @@ pipeline {
     
     environment {
         // Change this line to your actual Docker Hub username!
-        DOCKER_IMAGE = 'mrdevqureshi'/yousuf-cicd-pipeline'
+        DOCKER_IMAGE = 'mrdevqureshi/yousuf-cicd-pipeline'
         IMAGE_TAG = "${BUILD_NUMBER}"
     }
     
